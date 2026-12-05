@@ -16,7 +16,7 @@ graalvm-js-scriptengine = { module = "org.graalvm.js:js-scriptengine", version =
 graalvm-shadowed-icu4j = { module = "org.graalvm.shadowed:icu4j", version = "25.6.5.1" }
 graalvm-truffle-api = { module = "org.graalvm.truffle:truffle-api", version = "25.4.4.1.1" }
 graalvm-truffle-compiler = { module = "org.graalvm.truffle:truffle-compiler", version = "25.4.4.1.1" }
-graalvm-truffle-enterprise = { module = "org.graalvm.truffle:truffle-enterprise", version = "25.4.4.1.1" }
+graalvm-truffle-enterprise = { module = "org.graalvm.truffle:truffle-enterprise", version = "25.6.5.1" }
 graalvm-truffle-runtime = { module = "org.graalvm.truffle:truffle-runtime", version = "25.4.4.1.1" }
 graalvm-polyglot = { module = "org.graalvm.polyglot:polyglot", version = "25.1.3" }
 graalvm-sdk-collections = { module = "org.graalvm.sdk:collections", version = "25.4.4.1.1" }
