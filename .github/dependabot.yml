@@ -8,5 +8,3 @@ updates:
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
-      # 锁死 graalvm 全家：25.4.x 升 25.6.x 属 minor，ignore major 挡不住，需人工对齐后手动升级（2026-12-06）
-      - dependency-name: "org.graalvm.*:*"
