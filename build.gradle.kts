@@ -4,7 +4,7 @@ import org.gradle.language.jvm.tasks.ProcessResources
 plugins {
     java
     alias(libs.plugins.shadow)
-    id("xyz.jpenilla.run-paper") version "3.1.0"
+    id("xyz.jpenilla.run-paper") version "3.2.0"
     id("maven-publish")
     id("signing")
     id("io.github.sgtsilvio.gradle.maven-central-publishing") version "0.6.0"
